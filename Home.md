@@ -1,1 +1,1 @@
-[book](https://zhjwpku.com/assets/pdf/books/C++.Primer.Plus.6th.Edition.Oct.2011.pdf)Welcome to the C-plus-plus wiki!
+[C++.Primer.Plus.6th.Edition](https://zhjwpku.com/assets/pdf/books/C++.Primer.Plus.6th.Edition.Oct.2011.pdf)
